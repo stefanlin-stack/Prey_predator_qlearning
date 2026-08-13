@@ -1,0 +1,24 @@
+Predator Prey Q Learning
+
+In this project I experienced with the idea of Q learning with a predator hard coded to chase the prey and the prey learning how to avoid the predator.
+
+It uses reinformecement learning basically a way of teaching Ai by it letting it do whatevr it wants and giving them a reward for it
+
+how it works
+
+their is a envoirment grid where prey chooses to move and predator moves towards it
+the prey receives a score based on the distance between prey and predator
+
+q learning is used to update the value of each action
+
+
+some behaviors I found weird is the prey will die like 5-9 times before it settles in on deciding to hop around corners where then the predator will start bouncing around in the middle of the grid.
+
+What I learned
+-reinforcment learning
+-q tables
+-exploration vs exploitation
+-rewad deisgn
+-training and testing an rl agent
+-how unexpected behavior cna emerge from a learned training
+
